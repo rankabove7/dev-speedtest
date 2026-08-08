@@ -1,0 +1,35 @@
+{
+  "name": "dev-speedtest",
+  "version": "1.0.3",
+  "description": "Fast CLI internet speed test for developers — measures ping, jitter, download and upload speeds with detailed latency breakdown. Lightweight, zero-config.",
+  "main": "index.js",
+  "bin": {
+    "speedtest": "./index.js",
+    "dev-speedtest": "./index.js"
+  },
+  "scripts": {
+    "postinstall": "node setup.js",
+    "test": "echo \"no tests\" && exit 0"
+  },
+  "keywords": [
+    "speedtest", "internet-speed", "network", "ping", "latency", 
+    "bandwidth", "cli", "developer-tools", "network-tools", "diagnostics",
+    "devtools", "productivity", "network-monitor"
+  ],
+  "author": "devtools-oss",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devtools-oss/dev-speedtest"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "index.js",
+    "setup.js",
+    "sysmon.py",
+    "README.md",
+    "package.json"
+  ]
+}
